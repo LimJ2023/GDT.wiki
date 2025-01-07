@@ -3,4 +3,5 @@
 ***
 
 ## 1. Coupons
-### * GET
+
+Base URI 
